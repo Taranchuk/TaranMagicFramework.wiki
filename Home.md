@@ -217,8 +217,7 @@ Here we define an ability that shoots chakra darts at your enemies.
 	</TaranMagicFramework.AbilityTierDef>
 </Defs>
 ```
-Example 2: "Aura of Vigor"
-This example showcases a self-buff that applies a hediff, provides stat offsets, and has a duration.
+Here we define an ability that can grant a hediff to the caster itself, granting hediff effects.
 ```xml
 <Defs>
 	<HediffDef>
@@ -294,8 +293,7 @@ This example showcases a self-buff that applies a hediff, provides stat offsets,
 	
 </Defs>
 ```
-Example 3: "Debilitating Wave" (Ranged AOE Hediff Aura)
-This example creates an ability that targets a location and applies a hediff to pawns in an area around that location.
+Here we create an ability that targets a location and applies a hediff to pawns in an area around that location.
 ```xml
 <Defs>
 	<HediffDef>
