@@ -370,8 +370,14 @@ Here we create an ability that targets a location and applies a hediff to pawns 
 		<jobDef>TMF_CastAbility</jobDef><!-- Job def that performs the casting job. You can override it with your own JobDef -->
 		<violent>true</violent><!-- Considered a hostile action -->
 	</TaranMagicFramework.AbilityTierDef>
-	
-	<!-- Granting the Debilitating Wave ability -->
+</Defs>
+```
+
+Granting or unlocking ability classes and abilities can be done various ways. Genes, hediffs, traits and weapons can all have `TaranMagicFramework.AbilityExtension` mod extension that can grant or unlock abilities when pawns acquire them. Additionally as long as pawns have an ability class unlocked, any `TaranMagicFramework.AbilityTierDef` that belongs to this class can have own `<acquireRequirement>` node that will make pawns auto acquire abilities providing they met all the conditions specified in xml. 
+
+Here is an example of a gene def granting the Debilitating Wave ability. 
+```xml
+<Defs>
 	<GeneDef>
 		<defName>MyMod_DebilitatingAffinityGene</defName>
 		<label>debilitating affinity</label>
@@ -394,6 +400,5 @@ Here we create an ability that targets a location and applies a hediff to pawns 
 			</li>
 		</modExtensions>
 	</GeneDef>
-	
 </Defs>
 ```
