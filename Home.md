@@ -1,6 +1,7 @@
 Example of magic system listed there. You can also check following mods that implement their own ability systems using the framework:
 [World of Naruto](https://steamcommunity.com/sharedfiles/filedetails/?id=3025338958) and 
 [The Saiyans](https://steamcommunity.com/sharedfiles/filedetails/?id=2768874080)
+
 Here is how do you setup it.
 ```xml
 <Defs>
