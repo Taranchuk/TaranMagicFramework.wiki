@@ -34,17 +34,6 @@ Here is how do you setup it.
 	</StatDef>
 
 	<StatDef ParentName="MyMod_Stat_Base">
-		<defName>MyMod_ChakraGenResistance</defName>
-		<label>Genjutsu damage resistance</label>
-		<description>Genjutsu damage resistance.</description>
-		<defaultBaseValue>0.1</defaultBaseValue>
-		<minValue>0</minValue>
-		<maxValue>0.95</maxValue>
-		<hideAtValue>0</hideAtValue>
-		<toStringStyle>PercentOne</toStringStyle>
-	</StatDef>
-
-	<StatDef ParentName="MyMod_Stat_Base">
 		<defName>MyMod_ChakraDamageMultiplier</defName>
 		<label>Chakra damage multiplier</label>
 		<description>Chakra damage multiplier.</description>
@@ -127,7 +116,7 @@ Here is how do you setup it.
 
 	<TaranMagicFramework.AbilityClassDef>
 		<defName>MyMod_NinjutsuClass</defName>
-		<label>My Ninjutsu</label>
+		<label>Ninjutsu</label>
 		<abilityResource>MyMod_ChakraEnergy</abilityResource>
 		<usesXPSystem>true</usesXPSystem>
 		<maxLevel>20</maxLevel>
