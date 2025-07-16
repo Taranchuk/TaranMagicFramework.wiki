@@ -1,7 +1,8 @@
 Example of magic system listed there. You can also check following mods that implement their own ability systems using the framework:
 [World of Naruto](https://steamcommunity.com/sharedfiles/filedetails/?id=3025338958)
 [The Saiyans](https://steamcommunity.com/sharedfiles/filedetails/?id=2768874080)
-Here is how do you setup it. 
+Here is how do you setup it.
+```xml
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 	<!-- we define stat defs for the new ability class -->
@@ -201,29 +202,20 @@ Here is how do you setup it.
 		<targetingParameters><!--Overall ability targeting parameters. -->
 			<canTargetPawns>true</canTargetPawns>
 			<canTargetBuildings>true</canTargetBuildings>
-			<canTargetSelf>false</canTargetSelf><!-- <canTargetLocations>true</canTargetLocations> --><!-- If the ability could target a point on the ground -->
-		</targetingParameters><!--
-            Overall ability effect radius (e.g., max range to target a location if canTargetLocations is true).
-            If a verb is used (like below), the verb's 'range' takes precedence for the verb's action.
-        --><!-- <effectRadius>25</effectRadius> --><!--
-            Overall Line of Sight requirement for the ability.
-            A verb might have its own, more specific LoS check.
-        --><!-- <requireLineOfSight>true</requireLineOfSight> -->
+			<canTargetSelf>false</canTargetSelf>
+		</targetingParameters>
+<effectRadius>25</effectRadius>
+<requireLineOfSight>true</requireLineOfSight> -->
 		<verbProperties>
 			<li Class="TaranMagicFramework.VerbPropertiesAbility">
 				<verbClass>TaranMagicFramework.Verb_ShootAbility</verbClass>
 				<label>cast chakra dart</label>
 				<hasStandardCommand>true</hasStandardCommand>
 				<defaultProjectile>MyMod_ChakraDart_Projectile</defaultProjectile>
-				<!-- Verb-specific range. For shooting, this is the crucial range. -->
 				<range>25</range>
-				<!-- Verb-specific warmup (e.g., aiming time). Distinct from castDurationTicks. -->
 				<warmupTime>0.5</warmupTime>
 				<soundCast>Shot_ChargeBlaster</soundCast>
 				<commandIcon>UI/Icons/Abilities/MyMod_ChakraDartIcon_Tier1</commandIcon>
-				<!-- Most verbs (like Verb_ShootAbility) handle their own LoS checks. -->
-				<!-- <requireLineOfSight>true</requireLineOfSight> -->
-				<!-- Usually not needed here if verb handles it. -->
 			</li>
 		</verbProperties>
 		<jobDef>TMF_CastAbility</jobDef>
@@ -310,6 +302,7 @@ This example showcases a self-buff that applies a hediff, provides stat offsets,
 
 Example 3: "Debilitating Wave" (Ranged AOE Hediff Aura)
 This example creates an ability that targets a location and applies a hediff to pawns in an area around that location.
+```xml
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 	<HediffDef>
@@ -412,3 +405,4 @@ This example creates an ability that targets a location and applies a hediff to 
 	</GeneDef>
 	
 </Defs>
+```
