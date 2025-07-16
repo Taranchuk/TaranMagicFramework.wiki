@@ -155,7 +155,12 @@ Here is how do you setup it.
 		<backgroundTexPath>UI/Backgrounds/MyMod_BasicNinjutsuBG</backgroundTexPath>
 		<iconTexPath>UI/Icons/MyMod_BasicNinjutsuIcon</iconTexPath>
 	</TaranMagicFramework.AbilityTreeDef>
-	
+</Defs>
+```
+
+Here we define an ability that shoots chakra darts at your enemies.
+```xml
+<Defs>
 	<ThingDef ParentName="BaseBullet">
 		<defName>MyMod_ChakraDart_Projectile</defName>
 		<label>chakra dart</label>
@@ -222,10 +227,10 @@ Here is how do you setup it.
 		<violent>true</violent>
 	</TaranMagicFramework.AbilityTierDef>
 </Defs>
-
+```
 Example 2: "Aura of Vigor"
 This example showcases a self-buff that applies a hediff, provides stat offsets, and has a duration.
-<?xml version="1.0" encoding="utf-8" ?>
+```xml
 <Defs>
 	<HediffDef>
 		<defName>MyMod_AuraOfVigorHediff</defName>
@@ -299,7 +304,7 @@ This example showcases a self-buff that applies a hediff, provides stat offsets,
 	</TaranMagicFramework.AbilityTierDef>
 	
 </Defs>
-
+```
 Example 3: "Debilitating Wave" (Ranged AOE Hediff Aura)
 This example creates an ability that targets a location and applies a hediff to pawns in an area around that location.
 ```xml
