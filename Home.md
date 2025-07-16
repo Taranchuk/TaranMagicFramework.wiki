@@ -3,7 +3,6 @@ Example of magic system listed there. You can also check following mods that imp
 [The Saiyans](https://steamcommunity.com/sharedfiles/filedetails/?id=2768874080)
 Here is how do you setup it.
 ```xml
-<?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 	<!-- we define stat defs for the new ability class -->
 	<StatCategoryDef>
@@ -308,7 +307,6 @@ This example showcases a self-buff that applies a hediff, provides stat offsets,
 Example 3: "Debilitating Wave" (Ranged AOE Hediff Aura)
 This example creates an ability that targets a location and applies a hediff to pawns in an area around that location.
 ```xml
-<?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 	<HediffDef>
 		<defName>MyMod_WeakenedStateHediff</defName>
